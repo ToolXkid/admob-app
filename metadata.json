@@ -1,0 +1,5 @@
+{
+  "name": "React Ad Experience Simulator",
+  "description": "A web application that simulates a rewarded ad experience, inspired by mobile app monetization patterns. Users can watch a short, simulated ad to receive a 'reward'.",
+  "requestFramePermissions": []
+}
